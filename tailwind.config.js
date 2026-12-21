@@ -10,7 +10,17 @@ export default {
   ],
   theme: {
     extend: {
-      colors: {
+      colors: { // New colour scheme
+        paper: "#F2F2F2",
+        ink: "#171738",
+        muted: "#4A4A68",
+        accent: {
+          DEFAULT: "#AF1B3F",   // → text-accent, bg-accent
+          dark: "#8E1533",      // → hover:bg-accent-dark
+          light: "#E8557A",     // → text-accent-light (on ink only)
+        },
+        line: "#CCCCCC",
+        // Legacy colours (remove later if new colour scheme works out)
         color: {
           1: "#AC6AFF",
           2: "#FFC876",

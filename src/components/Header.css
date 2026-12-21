@@ -1,20 +1,29 @@
 .Header {
     position: sticky;
     top: 0;
-    background-color: #a4a8d1;
-    z-index: 1000; 
+    z-index: 1000;
     width: 100%;
-    border-bottom: 1px solid #ccc; 
-    padding: 10px; 
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+    padding: 10px;
     text-align: center;
+    background-color: theme('colors.ink');
 }
 
 .navigation {
-    list-style-type: none; 
-    display: flex; 
-    padding: 0; 
-    margin: 10px;
-    gap: 25%;
-    offset: 10%;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
 }
+
+.navigation a {
+    color: theme('colors.paper');
+    transition: color 200ms;
+}
+
+.navigation a:hover {
+    color: theme('colors.accent.light');
+}
+

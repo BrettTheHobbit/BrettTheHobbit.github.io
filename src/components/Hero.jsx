@@ -9,7 +9,11 @@ const Hero = () => {
 During my degree I've been involved in QMind, Queen's AI consulting team, and completed an undergraduate thesis evaluating Explainable AI frameworks for clinical epilepsy diagnosis. Outside of academics I've taken on freelance web development work and enjoy building personal projects to keep learning.
 I'm currently looking for opportunities where I can contribute, grow, and keep building things.
       </p>
-      <div className="flex gap-4">
+      <div className="flex flex-wrap justify-center gap-4">
+        <a href="/Brett_Hobbs_Resume.pdf" target="_blank" rel="noreferrer"
+          className="px-6 py-3 border border-gray-600 text-white rounded-lg text-sm font-medium">
+          Résumé
+        </a>
         <a href="#projects" className="px-6 py-3 bg-white text-black rounded-lg text-sm font-medium">
           View my work
         </a>

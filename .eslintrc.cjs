@@ -12,6 +12,8 @@ module.exports = {
   settings: { react: { version: '18.2' } },
   plugins: ['react-refresh'],
   rules: {
+    //Allows apostrophies in prose
+    'react/no-unescaped-entities': ['error', { forbid: ['>', '"', '}'] }],
     'react/jsx-no-target-blank': 'off',
     'react-refresh/only-export-components': [
       'warn',

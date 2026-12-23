@@ -1,23 +1,4 @@
-const projects = [
-  {
-    name: "Currie Custom Contracting",
-    description: "Freelance web development project for a local contracting business. Designed and built a professional business website to establish their online presence.",
-    url: "https://github.com/BrettTheHobbit/CurrieCustomContracting",
-    tags: ["Vite", "Tailwind CSS", "Firebase", "Freelance"],
-  },
-  {
-    name: "XAI Benchmarking for EEG Seizure Detection",
-    description: "Undergraduate thesis evaluating three Explainable AI frameworks — SHAP, LIME, and Counterfactual explanations — for clinical epilepsy diagnosis. Trained logistic regression and random forest classifiers on EEG time-series features and compared explanation faithfulness, complexity, and agreement.",
-    url: "https://github.com/BrettTheHobbit/hctsa_python/blob/main/Final_Thesis___Brett_Hobbs%20(4).pdf",
-    tags: ["Python", "XAI", "SHAP", "LIME", "Machine Learning"],
-  },
-  {
-    name: "Personal Portfolio",
-    description: "This portfolio site, designed and built from scratch to showcase my projects and experience.",
-    url: "https://github.com/BrettTheHobbit/BrettTheHobbit.github.io",
-    tags: ["React", "Vite", "Tailwind CSS"],
-  },
-]
+import projects from "../data/projects"
 
 const Projects = () => {
   return (
@@ -25,13 +6,7 @@ const Projects = () => {
       <h2 className="text-3xl font-medium text-white text-center mb-12">Projects</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {projects.map((project) => (
-          <a
-            key={project.name}
-            href={project.url}
-            target="_blank"
-            rel="noreferrer"
-            className="border border-gray-800 rounded-xl p-6 hover:border-gray-600 transition-colors"
-          >
+          <article key={project.name} className="flex flex-col border border-gray-800 rounded-xl p-6">
             <h3 className="text-white font-medium text-lg mb-2">{project.name}</h3>
             <p className="text-gray-400 text-sm mb-4">{project.description}</p>
             <div className="flex flex-wrap gap-2">
@@ -41,7 +16,22 @@ const Projects = () => {
                 </span>
               ))}
             </div>
-          </a>
+            {project.links.length > 0 && (
+              <div className="mt-auto pt-4 flex flex-wrap gap-4 text-sm">
+                {project.links.map((link) => (
+                  <a
+                    key={link.url}
+                    href={link.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-white underline underline-offset-4 hover:text-gray-300 transition-colors"
+                  >
+                    {link.label} <span aria-hidden="true">↗</span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </article>
         ))}
       </div>
     </section>

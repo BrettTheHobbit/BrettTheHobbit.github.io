@@ -1,18 +1,28 @@
 const About = () => {
   return (
-    <section id="about" className="flex flex-col items-center px-6 py-24 max-w-3xl mx-auto text-center">
-      <h2 className="text-3xl font-medium text-white mb-6">About Me</h2>
-      <p className="text-gray-400 mb-4">
-        I'm Brett Hobbs, a computer science student at Queen's University specialising in artificial intelligence, 
-        with a passion for exploring as many areas of CS as I can.
-      </p>
-      <p className="text-gray-400 mb-4">
-        During my degree I've been involved in extracurriculars like <a href="https://qmind.ca" className="text-white underline">QMind</a> to 
-        deepen my learning beyond the classroom.
-      </p>
-      <p className="text-gray-400">
-        I've built projects using Python, JavaScript, and C#, working with frameworks like React and Pandas.
-      </p>
+    <section id="about" className="px-6 py-24 max-w-2xl mx-auto">
+      <h2 className="text-3xl font-medium text-white mb-6 text-center">About Me</h2>
+      <div className="space-y-4 text-gray-400">
+        <p>
+          I spent five years at Queen's studying computer science with a focus on AI. Along the way
+          I wrote code at TD, worked as a business analyst at Global Affairs Canada, and built a full
+          website for a local contractor as a freelancer.
+        </p>
+        <p>
+          Those jobs taught me that the hardest part is rarely the code. It's understanding what
+          the people relying on it actually need. That's what drew me to Smith's Master of
+          Management Analytics, where I'm also class president.
+        </p>
+        <p>
+          On the research side, I co-wrote a paper on retrieval-augmented generation
+          with <a href="https://qmind.ca" target="_blank" rel="noreferrer" className="text-white underline">QMind</a> that
+          we presented at CUCAI, and my co-written undergraduate thesis tested how well explainable
+          AI methods hold up when diagnosing epilepsy from EEG data.
+        </p>
+        <p>
+          Away from a screen, I'm usually taking photos, working on digital art, or losing at chess.
+        </p>
+      </div>
     </section>
   )
 }

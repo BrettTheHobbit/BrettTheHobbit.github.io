@@ -4,7 +4,7 @@ const Hero = () => {
       <p className="text-sm uppercase tracking-widest text-gray-400 mb-3">Hi, I'm</p>
       <h1 className="text-5xl font-medium text-white mb-4">Brett Hobbs</h1>
       <p className="text-xl text-gray-300 mb-6">Computer scientist turning data into decisions</p>
-      <p className="text-gray-400 max-w-xl mb-4">
+      <p className="text-gray-400 max-w-xl mb-4 text-balance">
         I studied computer science at Queen's, specialising in AI, and I'm now doing a Master of
         Management Analytics at Smith School of Business. I like the space where code, data and
         business problems meet.

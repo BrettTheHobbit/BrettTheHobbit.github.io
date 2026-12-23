@@ -1,6 +1,6 @@
 const Footer = () => {
   return (
-    <footer className="w-full text-center py-6 text-sm text-gray-400 border-t border-gray-800">
+    <footer className="w-full text-center py-6 text-sm bg-ink text-line">
       <p>© {new Date().getFullYear()} Brett Hobbs. All rights reserved.</p>
     </footer>
   )

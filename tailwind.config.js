@@ -49,7 +49,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["var(--font-sora)", ...fontFamily.sans],
+        sans: ["Inter", ...fontFamily.sans],
+        serif: ["Fraunces", ...fontFamily.serif],
+        mono: ["IBM Plex Mono", ...fontFamily.mono],
         code: "var(--font-code)",
         grotesk: "var(--font-grotesk)",
       },

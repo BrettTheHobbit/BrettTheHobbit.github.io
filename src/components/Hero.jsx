@@ -1,28 +1,81 @@
+const label = "font-mono text-sm text-accent mb-2"
+const tile = "bg-white border border-line rounded-2xl p-5 md:p-6"
+
 const Hero = () => {
   return (
-    <section className="flex flex-col items-center justify-center min-h-screen text-center px-6">
-      <p className="text-sm uppercase tracking-widest text-muted mb-3">Hi, I'm</p>
-      <h1 className="text-5xl font-medium text-ink mb-4">Brett Hobbs</h1>
-      <p className="text-xl text-ink mb-6">Computer scientist turning data into decisions</p>
-      <p className="text-muted max-w-xl mb-4 text-balance">
-        I studied computer science at Queen's, specialising in AI, and I'm now doing a Master of
-        Management Analytics at Smith School of Business. I like the space where code, data and
-        business problems meet.
-      </p>
-      <p className="text-sm text-ink mb-8">
-        Currently looking for an analytics internship as part of my MMA.
-      </p>
-      <div className="flex flex-wrap justify-center gap-4">
-        <a href="#projects" className="px-6 py-3 bg-accent text-paper rounded-lg text-sm font-medium">
-          View my work
-        </a>
-        <a href="#contact" className="px-6 py-3 border border-ink text-ink rounded-lg text-sm font-medium">
-          Get in touch
-        </a>
-        <a href="/Brett_Hobbs_Resume.pdf" target="_blank" rel="noreferrer"
-          className="px-6 py-3 border border-ink text-ink rounded-lg text-sm font-medium">
-          Résumé
-        </a>
+    <section className="max-w-5xl mx-auto px-6 pt-12 pb-12">
+      <div className="grid grid-cols-2 lg:grid-cols-4 lg:auto-rows-[minmax(8rem,auto)] grid-flow-dense gap-4">
+
+        {/* Intro: the main pitch */}
+        <div className={`${tile} col-span-2 lg:row-span-2 flex flex-col justify-center`}>
+          <p className={label}>Brett Hobbs · open to internships</p>
+          <h1 className="text-4xl md:text-5xl leading-tight mb-4 text-balance">
+            Computer scientist turning data into decisions.
+          </h1>
+          <p className="text-muted mb-6">
+            I studied computer science at Queen's, specialising in AI, and I'm now doing a Master
+            of Management Analytics at Smith School of Business.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <a href="#projects" className="px-5 py-2.5 bg-accent text-paper rounded-lg text-sm font-medium">
+              View my work
+            </a>
+            <a href="/Brett_Hobbs_Resume.pdf" target="_blank" rel="noreferrer"
+              className="px-5 py-2.5 border border-ink text-ink rounded-lg text-sm font-medium">
+              Résumé
+            </a>
+          </div>
+        </div>
+
+        {/* Toolkit (swap for a photo later) */}
+        <div className="lg:row-span-2 bg-ink text-paper rounded-2xl p-5 md:p-6 flex flex-col justify-end">
+          <p className="font-mono text-sm text-accent-light mb-3">Toolkit</p>
+          <ul className="font-serif text-xl space-y-1">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Power BI</li>
+            <li>PyTorch</li>
+          </ul>
+        </div>
+
+        {/* Now */}
+        <div className="bg-accent text-paper rounded-2xl p-5 md:p-6">
+          <p className="font-mono text-sm mb-2">Now</p>
+          <p className="font-serif text-2xl">Smith MMA</p>
+          <p className="text-sm mt-1">4.0 GPA · class president</p>
+        </div>
+
+        {/* Previously */}
+        <div className={tile}>
+          <p className={label}>Previously</p>
+          <ul className="text-sm space-y-1">
+            <li>Global Affairs Canada</li>
+            <li>TD Bank</li>
+            <li>Freelance web dev</li>
+          </ul>
+        </div>
+
+        {/* Featured project */}
+        <div className={`${tile} col-span-2 lg:col-span-3 flex flex-col md:flex-row md:items-center md:justify-between gap-4`}>
+          <div>
+            <p className={label}>Featured project</p>
+            <p className="font-serif text-2xl mb-1">Explainable AI for EEG seizure detection</p>
+            <p className="text-sm text-muted">
+              SHAP was the most faithful, LIME the easiest to read and counterfactuals the most actionable.
+            </p>
+          </div>
+          <a href="/Undergrad_Thesis_Brett_Hobbs.pdf" target="_blank" rel="noreferrer"
+            className="text-accent underline underline-offset-4 hover:text-accent-dark whitespace-nowrap">
+            Read the thesis <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        {/* Off-screen */}
+        <div className={tile}>
+          <p className={label}>Off-screen</p>
+          <p className="text-sm">Photography, digital art, and losing at chess.</p>
+        </div>
+
       </div>
     </section>
   )

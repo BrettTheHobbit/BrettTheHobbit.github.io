@@ -1,31 +1,32 @@
 import education from "../data/education"
 import skills from "../data/skills"
+import SectionHeading from "./SectionHeading"
 
 const Education = () => {
   return (
-    <section id="education" className="px-6 py-24 max-w-3xl mx-auto">
-      <h2 className="text-3xl font-medium text-ink text-center mb-12">Education & Skills</h2>
-      <ol className="space-y-10 mb-16">
+    <section id="education" className="max-w-5xl mx-auto px-6 py-12">
+      <SectionHeading number="04" label="Education & skills" title="What I've studied and use" />
+      <ol className="max-w-3xl space-y-10 mb-16">
         {education.map((entry) => (
-          <li key={entry.degree}>
-            <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 mb-3">
+          <li key={entry.degree} className="grid sm:grid-cols-[8rem_1fr] gap-x-6 gap-y-1">
+            <p className="font-mono text-sm text-muted sm:pt-1">{entry.dates}</p>
+            <div>
               <h3 className="text-ink font-medium text-lg">
                 {entry.degree} <span className="text-muted font-normal">· {entry.school}</span>
               </h3>
-              <p className="text-sm text-muted">{entry.dates}</p>
+              <ul className="list-disc pl-5 mt-3 space-y-2 text-muted">
+                {entry.details.map((detail) => (
+                  <li key={detail}>{detail}</li>
+                ))}
+              </ul>
             </div>
-            <ul className="list-disc pl-5 space-y-2 text-muted">
-              {entry.details.map((detail) => (
-                <li key={detail}>{detail}</li>
-              ))}
-            </ul>
           </li>
         ))}
       </ol>
-      <dl className="space-y-6">
+      <dl className="max-w-3xl space-y-6">
         {skills.map((skill) => (
-          <div key={skill.group}>
-            <dt className="text-ink font-medium mb-2">{skill.group}</dt>
+          <div key={skill.group} className="grid sm:grid-cols-[8rem_1fr] gap-x-6 gap-y-2">
+            <dt className="font-mono text-sm text-muted sm:pt-1">{skill.group}</dt>
             <dd className="flex flex-wrap gap-2">
               {skill.items.map((item) => (
                 <span key={item} className="text-xs px-2 py-1 border border-line text-muted rounded-full">

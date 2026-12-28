@@ -1,8 +1,10 @@
+import SectionHeading from "./SectionHeading"
+
 const About = () => {
   return (
-    <section id="about" className="px-6 py-24 max-w-2xl mx-auto">
-      <h2 className="text-3xl font-medium text-ink mb-6 text-center">About Me</h2>
-      <div className="space-y-4 text-muted">
+    <section id="about" className="max-w-5xl mx-auto px-6 py-12">
+      <SectionHeading number="01" label="About" title="A bit about me" />
+      <div className="max-w-2xl space-y-4 text-muted">
         <p>
           I spent five years at Queen's studying computer science with a focus on AI. Along the way
           I wrote code at TD, worked as a business analyst at Global Affairs Canada, and built a full

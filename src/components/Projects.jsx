@@ -1,9 +1,10 @@
 import projects from "../data/projects"
+import SectionHeading from "./SectionHeading"
 
 const Projects = () => {
   return (
-    <section id="projects" className="px-6 py-24 max-w-5xl mx-auto">
-      <h2 className="text-3xl font-medium text-ink text-center mb-12">Projects</h2>
+    <section id="projects" className="max-w-5xl mx-auto px-6 py-12">
+      <SectionHeading number="03" label="Projects" title="Things I've built" />
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {projects.map((project) => (
           <article key={project.name} className="flex flex-col border bg-white border-line rounded-xl p-6">

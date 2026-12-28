@@ -1,23 +1,24 @@
 import experience from "../data/experience"
+import SectionHeading from "./SectionHeading"
 
 const Experience = () => {
   return (
-    <section id="experience" className="px-6 py-24 max-w-3xl mx-auto">
-      <h2 className="text-3xl font-medium text-ink text-center mb-12">Experience</h2>
-      <ol className="space-y-10">
+    <section id="experience" className="max-w-5xl mx-auto px-6 py-12">
+      <SectionHeading number="02" label="Experience" title="Where I've worked" />
+      <ol className="max-w-3xl space-y-10">
         {experience.map((job) => (
-          <li key={`${job.org}-${job.role}`}>
-            <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 mb-3">
+          <li key={`${job.org}-${job.role}`} className="grid sm:grid-cols-[8rem_1fr] gap-x-6 gap-y-1">
+            <p className="font-mono text-sm text-muted sm:pt-1">{job.dates}</p>
+            <div>
               <h3 className="text-ink font-medium text-lg">
                 {job.role} <span className="text-muted font-normal">· {job.org}</span>
               </h3>
-              <p className="text-sm text-muted">{job.dates}</p>
+              <ul className="list-disc pl-5 mt-3 space-y-2 text-muted">
+                {job.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
             </div>
-            <ul className="list-disc pl-5 space-y-2 text-muted">
-              {job.points.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
           </li>
         ))}
       </ol>

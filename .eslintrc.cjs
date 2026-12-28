@@ -15,6 +15,8 @@ module.exports = {
     //Allows apostrophies in prose
     'react/no-unescaped-entities': ['error', { forbid: ['>', '"', '}'] }],
     'react/jsx-no-target-blank': 'off',
+    // PropTypes is legacy (React 19 no longer checks it), so don't require it
+    'react/prop-types': 'off',
     'react-refresh/only-export-components': [
       'warn',
       { allowConstantExport: true },

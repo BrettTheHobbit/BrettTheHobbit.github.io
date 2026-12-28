@@ -11,7 +11,7 @@ const App = () => {
   return (
     <>
       <Header />
-      <main>
+      <main id="main">
         <Hero />
         <About/>
         <Experience/>

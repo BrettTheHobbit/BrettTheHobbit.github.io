@@ -17,11 +17,11 @@ const Hero = () => {
             of Management Analytics at Smith School of Business.
           </p>
           <div className="flex flex-wrap gap-3">
-            <a href="#projects" className="px-5 py-2.5 bg-accent text-paper rounded-lg text-sm font-medium">
+            <a href="#projects" className="px-5 py-2.5 bg-accent text-paper rounded-lg text-sm font-medium hover:bg-accent-dark transition-colors">
               View my work
             </a>
             <a href="/Brett_Hobbs_Resume.pdf" target="_blank" rel="noreferrer"
-              className="px-5 py-2.5 border border-ink text-ink rounded-lg text-sm font-medium">
+              className="px-5 py-2.5 border border-ink text-ink rounded-lg text-sm font-medium hover:bg-ink hover:text-paper transition-colors">
               Résumé
             </a>
           </div>
@@ -65,7 +65,7 @@ const Hero = () => {
             </p>
           </div>
           <a href="/Undergrad_Thesis_Brett_Hobbs.pdf" target="_blank" rel="noreferrer"
-            className="text-accent underline underline-offset-4 hover:text-accent-dark whitespace-nowrap">
+            className="link whitespace-nowrap">
             Read the thesis <span aria-hidden="true">↗</span>
           </a>
         </div>

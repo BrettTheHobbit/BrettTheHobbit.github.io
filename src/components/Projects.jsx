@@ -25,7 +25,7 @@ const Projects = () => {
                     href={link.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-accent underline underline-offset-4 hover:text-accent-dark transition-colors"
+                    className="link"
                   >
                     {link.label} <span aria-hidden="true">↗</span>
                   </a>

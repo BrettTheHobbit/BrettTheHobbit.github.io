@@ -8,8 +8,10 @@
   color-scheme: light;
 }
 
-* {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 @layer base {
@@ -18,6 +20,22 @@
   }
   h1, h2 {
     @apply font-serif;
+  }
+  [id] {
+    scroll-margin-top: 4.5rem;
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.accent.DEFAULT');
+    outline-offset: 2px;
+  }
+  header :focus-visible {
+    outline-color: theme('colors.accent.light');
+  }
+}
+
+@layer components {
+  .link {
+    @apply text-accent underline underline-offset-4 hover:text-accent-dark transition-colors;
   }
 }
 

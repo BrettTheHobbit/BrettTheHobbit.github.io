@@ -17,7 +17,7 @@ const About = () => {
         </p>
         <p>
           On the research side, I co-wrote a paper on retrieval-augmented generation
-          with <a href="https://qmind.ca" target="_blank" rel="noreferrer" className="text-accent underline">QMind</a> that
+          with <a href="https://qmind.ca" target="_blank" rel="noreferrer" className="link">QMind</a> that
           we presented at CUCAI, and my undergraduate thesis, supervised by Dr. Hu, tested how well
           explainable AI methods hold up when diagnosing epilepsy from EEG data.
         </p>

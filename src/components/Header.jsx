@@ -1,15 +1,29 @@
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
 const links = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
   { label: "Résumé", href: "/Brett_Hobbs_Resume.pdf", external: true },
 ]
 
 const Header = () => {
   const [open, setOpen] = useState(false)
+  const buttonRef = useRef(null)
+
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e) => {
+      if (e.key === "Escape") {
+        setOpen(false)
+        buttonRef.current?.focus()
+      }
+    }
+    document.addEventListener("keydown", onKey)
+    return () => document.removeEventListener("keydown", onKey)
+  }, [open])
 
   return (
     <header className="sticky top-0 z-50 bg-ink text-paper">
@@ -25,8 +39,9 @@ const Header = () => {
         </a>
 
         <button
+          ref={buttonRef}
           type="button"
-          className="md:hidden text-sm"
+          className="md:hidden text-sm px-3 py-3 -mr-3 hover:text-accent-light transition-colors"
           aria-expanded={open}
           aria-controls="site-menu"
           onClick={() => setOpen(!open)}

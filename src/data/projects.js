@@ -19,7 +19,7 @@ const projects = [
   {
     name: "Currie Custom Contracting",
     description: "Freelance client work: a full website for a contracting business in Milton, Ontario. I ran the whole project, from weekly meetings with the owner to launch, building a React front end with a REST API for user sign-in and stored data.",
-    tags: ["React", "REST API", "SQL", "Freelance"], // swap "SQL" for "Firebase" if that's what package.json shows
+    tags: ["React", "REST API", "SQL", "Freelance"],
     links: [],
   },
 ]
